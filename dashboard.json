@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T07:19:32.834505+00:00",
+  "generated_at_utc": "2026-12-04T09:02:03.788265+00:00",
   "latest_result": {
-    "draw_id": 2471,
-    "date": "2026-11-30",
+    "draw_id": 2472,
+    "date": "2026-12-03",
     "main_numbers": [
-      10,
-      14,
+      7,
+      11,
+      21,
       23,
-      28,
-      40,
-      42
+      27,
+      37
     ],
-    "additional_number": 31
+    "additional_number": 35
   },
   "next_prediction": {
     "schema_version": 1,
-    "target_draw_id": 2472,
+    "target_draw_id": 2473,
     "predicted_grid": [
+      6,
       10,
       13,
       15,
       24,
-      27,
       30
     ],
-    "created_at_utc": "2026-12-01T07:19:29.156894+00:00",
-    "prediction_deadline_utc": "2026-12-02T22:00:00+00:00",
-    "history_through_draw_id": 2471,
-    "history_sha256": "43b146b5b7ea54c372a45d877c8ca9e6d91038fa5446fe2bf71e703007514a8f",
+    "created_at_utc": "2026-12-04T09:02:00.520151+00:00",
+    "prediction_deadline_utc": "2026-12-06T22:00:00+00:00",
+    "history_through_draw_id": 2472,
+    "history_sha256": "77aaaa6c887866628dffae66d8600b15061cc2c6601525769d5c254759c5a7bd",
     "model_sha256": "4ddd3febe8e7272feddbe69ce206c8e50af81d2543e1609f1fd05206ba557798",
     "best_epoch": 96,
     "sequence_length": 40,
     "source_check": {
-      "checked_at_utc": "2026-12-01T07:19:27.450778+00:00",
+      "checked_at_utc": "2026-12-04T09:01:59.075384+00:00",
       "source": "https://www.lldj.com/en/LatestResults",
-      "latest_draw_id": 2471,
+      "latest_draw_id": 2472,
       "new_draws": 1,
       "latest_result_corrected": false,
-      "history_sha256": "43b146b5b7ea54c372a45d877c8ca9e6d91038fa5446fe2bf71e703007514a8f"
+      "history_sha256": "77aaaa6c887866628dffae66d8600b15061cc2c6601525769d5c254759c5a7bd"
     }
   },
   "model": {
@@ -155,26 +155,26 @@
     "historical_score_note": "The test set was used to select this model. These are historical tuning scores, not future performance."
   },
   "status": {
-    "last_successful_update_utc": "2026-12-01T07:19:29.180604+00:00",
-    "history_through_draw_id": 2471,
-    "target_draw_id": 2472,
+    "last_successful_update_utc": "2026-12-04T09:02:00.537969+00:00",
+    "history_through_draw_id": 2472,
+    "target_draw_id": 2473,
     "outcome": "prediction_created",
     "source_check": {
-      "checked_at_utc": "2026-12-01T07:19:27.450778+00:00",
+      "checked_at_utc": "2026-12-04T09:01:59.075384+00:00",
       "source": "https://www.lldj.com/en/LatestResults",
-      "latest_draw_id": 2471,
+      "latest_draw_id": 2472,
       "new_draws": 1,
       "latest_result_corrected": false,
-      "history_sha256": "43b146b5b7ea54c372a45d877c8ca9e6d91038fa5446fe2bf71e703007514a8f"
+      "history_sha256": "77aaaa6c887866628dffae66d8600b15061cc2c6601525769d5c254759c5a7bd"
     }
   },
   "live_performance": {
-    "draws": 15,
+    "draws": 16,
     "three_plus_count": 0,
     "three_plus_rate": 0.0,
     "match_counts_0_to_6": [
       4,
-      9,
+      10,
       2,
       0,
       0,
@@ -185,6 +185,42 @@
     "selection_score": 0.0
   },
   "prediction_history": [
+    {
+      "schema_version": 1,
+      "draw_id": 2472,
+      "actual": {
+        "draw_id": 2472,
+        "date": "2026-12-03",
+        "main_numbers": [
+          7,
+          11,
+          21,
+          23,
+          27,
+          37
+        ],
+        "additional_number": 35
+      },
+      "forecast_sha256": "2cf5c517e30afd3fd2a1d3003639891bd62122d4045f87b0e9addd2b780c3ba3",
+      "actual_sha256": "62c55f4f3f278fb9568b3133384a931b70b065b5ee15db24756016bc6c205c02",
+      "predicted_grid": [
+        10,
+        13,
+        15,
+        24,
+        27,
+        30
+      ],
+      "matched_numbers": [
+        27
+      ],
+      "main_hits": 1,
+      "three_plus": false,
+      "weighted_points": 0,
+      "model_sha256": "4ddd3febe8e7272feddbe69ce206c8e50af81d2543e1609f1fd05206ba557798",
+      "forecast_created_at_utc": "2026-12-01T07:19:29.156894+00:00",
+      "scored_at_utc": "2026-12-04T09:01:59.117195+00:00"
+    },
     {
       "schema_version": 1,
       "draw_id": 2471,
@@ -721,6 +757,19 @@
     }
   ],
   "draw_history": [
+    {
+      "draw_id": 2472,
+      "date": "2026-12-03",
+      "main_numbers": [
+        7,
+        11,
+        21,
+        23,
+        27,
+        37
+      ],
+      "additional_number": 35
+    },
     {
       "draw_id": 2471,
       "date": "2026-11-30",
